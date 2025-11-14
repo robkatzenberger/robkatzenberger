@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi — I'm Robert 👋
 
-<!--
-**robkatzenberger/robkatzenberger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder of **Prism Protocol**, an open, neutral handshake standard
+for identity + intent visibility across AI systems.
 
-Here are some ideas to get you started:
+My goal is to build verifiable trust infrastructure for the AI era —
+privacy-first, minimal, and globally adoptable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm building
+- Prism Protocol (open source standard)
+  
+### 🌱 Interests
+AI safety • distributed systems • cryptographic protocols • agent behavior • verification infrastructure
+
+### 📫 Get in touch
+X: @RHKatzenberger
+
