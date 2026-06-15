@@ -1,4 +1,4 @@
-# Hi — I'm Robert 👋
+# Hi — I'm Jr Period
 
 I'm the founder of **Prism Protocol**, an open, neutral handshake standard
 for identity + intent visibility across AI systems.
@@ -12,6 +12,5 @@ privacy-first, minimal, and globally adoptable.
 ###  Interests
 AI safety • distributed systems • cryptographic protocols • agent behavior • verification infrastructure • drag racing 
 
-###  Get in touch
-X: @RHKatzenberger
+
 
