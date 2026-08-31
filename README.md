@@ -1,4 +1,4 @@
-# Hi — I'm Jr Period
+# Hi — I'm Robert
 
 I'm the founder of **Prism Protocol**, an open, neutral handshake standard
 for identity + intent visibility across AI systems.
